@@ -1,0 +1,220 @@
+.preview-pane {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 50%;
+  transition: all 0.3s ease;
+}
+
+.preview-pane.light {
+  background-color: #ffffff;
+  color: #24292e;
+}
+
+.preview-pane.dark {
+  background-color: #0d1117;
+  color: #c9d1d9;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e1e4e8;
+  background-color: #f6f8fa;
+  font-weight: 600;
+}
+
+.preview-pane.dark .preview-header {
+  background-color: #161b22;
+  border-bottom-color: #30363d;
+  color: #c9d1d9;
+}
+
+.preview-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.word-count {
+  font-size: 12px;
+  color: #586069;
+  font-weight: normal;
+}
+
+.preview-pane.dark .word-count {
+  color: #8b949e;
+}
+
+.markdown-preview {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Markdown content styling */
+.markdown-preview h1,
+.markdown-preview h2,
+.markdown-preview h3,
+.markdown-preview h4,
+.markdown-preview h5,
+.markdown-preview h6 {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.markdown-preview h1 {
+  font-size: 2em;
+  border-bottom: 1px solid #e1e4e8;
+  padding-bottom: 0.3em;
+}
+
+.markdown-preview h2 {
+  font-size: 1.5em;
+  border-bottom: 1px solid #e1e4e8;
+  padding-bottom: 0.3em;
+}
+
+.markdown-preview h3 {
+  font-size: 1.25em;
+}
+
+.markdown-preview p {
+  margin-bottom: 16px;
+}
+
+.markdown-preview code {
+  background-color: rgba(27, 31, 35, 0.05);
+  border-radius: 3px;
+  font-size: 85%;
+  margin: 0;
+  padding: 0.2em 0.4em;
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+.preview-pane.dark .markdown-preview code {
+  background-color: rgba(110, 118, 129, 0.4);
+}
+
+.markdown-preview pre {
+  background-color: #f6f8fa;
+  border-radius: 6px;
+  font-size: 85%;
+  line-height: 1.45;
+  overflow: auto;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.preview-pane.dark .markdown-preview pre {
+  background-color: #161b22;
+}
+
+.markdown-preview pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+.markdown-preview blockquote {
+  border-left: 4px solid #dfe2e5;
+  color: #6a737d;
+  margin: 0 0 16px 0;
+  padding: 0 16px;
+}
+
+.preview-pane.dark .markdown-preview blockquote {
+  border-left-color: #30363d;
+  color: #8b949e;
+}
+
+.markdown-preview ul,
+.markdown-preview ol {
+  margin-bottom: 16px;
+  padding-left: 2em;
+}
+
+.markdown-preview li {
+  margin-bottom: 4px;
+}
+
+.markdown-preview img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.markdown-preview table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  margin-bottom: 16px;
+  display: block;
+  overflow-x: auto;
+}
+
+.markdown-preview th,
+.markdown-preview td {
+  border: 1px solid #dfe2e5;
+  padding: 6px 13px;
+}
+
+.preview-pane.dark .markdown-preview th,
+.preview-pane.dark .markdown-preview td {
+  border-color: #30363d;
+}
+
+.markdown-preview th {
+  background-color: #f6f8fa;
+  font-weight: 600;
+}
+
+.preview-pane.dark .markdown-preview th {
+  background-color: #161b22;
+}
+
+.markdown-preview a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.preview-pane.dark .markdown-preview a {
+  color: #58a6ff;
+}
+
+.markdown-preview a:hover {
+  text-decoration: underline;
+}
+
+/* Scrollbar styling */
+.markdown-preview::-webkit-scrollbar {
+  width: 8px;
+}
+
+.markdown-preview::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.markdown-preview::-webkit-scrollbar-thumb {
+  background-color: #d1d5da;
+  border-radius: 4px;
+}
+
+.preview-pane.dark .markdown-preview::-webkit-scrollbar-thumb {
+  background-color: #30363d;
+}
+
+.markdown-preview::-webkit-scrollbar-thumb:hover {
+  background-color: #959da5;
+}
+
+.preview-pane.dark .markdown-preview::-webkit-scrollbar-thumb:hover {
+  background-color: #484f58;
+} 
